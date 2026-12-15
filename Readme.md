@@ -191,3 +191,6 @@ Error: Could not create vector store
 ---
 
 ⭐ If you found this project helpful, please give it a star!
+
+This is the new text line i am using to testing purpose only to chech my repomind is working or not.
+
